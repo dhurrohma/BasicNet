@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "1. Ganjil, Genap, Prima, dengan Inheritance";
+}
+<h3>1. Ganjil, Genap, Prima, dengan Inheritance</h3>
+<p>Dhur Rohma - C# Developer</p>
+
+<table>
+    <tr>
+        <td style="vertical-align: top; padding-right: 20px; width:200px;">
+            <div style="font-size:15px;">
+                Enter numbers <br /> (comma separated)
+            </div>
+            <br /><br /><br /><br />
+            <div style="font-size:15px;">
+                Results
+            </div>
+        </td>
+
+        <td>
+            <form method="get">
+                <input type="text" name="numbers"
+                       value="@Context.Request.Query["numbers"]"
+                       style="width:350px; height:40px; padding:4px; border:1px solid #777;" />
+
+                <br /><br />
+
+                <div style="display:flex; gap:10px; margin-bottom:5px;">
+                    <button type="submit" name="actionType" value="all" style="flex:1;" class="btn btn-primary">
+                        All Data
+                    </button>
+
+                    <button type="submit" name="actionType" value="even" style="flex:1;" class="btn btn-primary">
+                        Even
+                    </button>
+                </div>
+
+                <div style="display:flex; gap:10px; margin-bottom:15px;">
+                    <button type="submit" name="actionType" value="odd" style="flex:1;" class="btn btn-primary">
+                        Odd
+                    </button>
+
+                    <button type="submit" name="actionType" value="prime" style="flex:1;" class="btn btn-primary">
+                        Prime
+                    </button>
+                </div>
+
+                <input type="text"
+                       value="@ViewBag.Result"
+                       style="width:350px; height:40px; padding:4px; border:1px solid #777;"
+                       readonly />
+            </form>
+        </td>
+    </tr>
+</table>

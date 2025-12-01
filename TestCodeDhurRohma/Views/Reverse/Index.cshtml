@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "2. Reverse/membalikan string";
+}
+
+<h3>2. Reverse/membalikan string</h3>
+<p>Dhur Rohma - C# Developer</p>
+
+<table>
+    <tr>
+        <td style="vertical-align: top; padding-right: 20px; width:200px;">
+            <div style="font-size:15px;">
+                Enter any word(s)
+            </div>
+            <br /><br /><br /><br />
+            <div style="font-size:15px;">
+                Results
+            </div>
+        </td>
+
+        <td>
+            <form method="get">
+                <input type="text" name="text" value="@Context.Request.Query["text"]"
+                       style="width:350px; height:40px; padding:4px; border:1px solid #777;" />
+
+                <br /><br />
+
+                <button type="submit" style="flex:1;" class="btn btn-primary">Reverse</button>
+                <br /><br />
+                <input type="text" value="@ViewBag.ReversedText"
+                       style="width:350px; height:40px; padding:4px; border:1px solid #777;"
+                       readonly />
+            </form>
+        </td>
+    </tr>
+</table>

@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "3. Hitung jumlah karakter";
+    var result = ViewBag.CharacterCount as Dictionary<char, int>;
+}
+
+<h3>3. Hitung jumlah karakter</h3>
+<p>Dhur Rohma - C# Developer</p>
+
+<table>
+    <tr>
+        <td style="vertical-align: top; padding-right: 20px; width:200px;">
+            <div style="font-size:15px;">
+                Enter any word(s)
+            </div>
+
+            <br /><br /><br /><br />
+            <div style="font-size:15px;">
+                Result
+            </div>
+        </td>
+
+        <td>
+            <form method="get">
+
+                <input type="text" name="text"
+                       value="@Context.Request.Query["text"]"
+                       style="width:350px; height:40px; border:1px solid #777;" />
+
+                <br /><br />
+
+                <button type="submit" style="flex:1;" class="btn btn-primary">Calculate</button>
+
+                <br /><br />
+
+                @if (result != null)
+                {
+                    foreach (var item in result)
+                    {
+                        <div style="margin-bottom:4px; font-size:15px;">
+                            @item.Key – @item.Value
+                        </div>
+                    }
+                }
+
+            </form>
+        </td>
+    </tr>
+</table>
